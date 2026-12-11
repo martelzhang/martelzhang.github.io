@@ -72,3 +72,15 @@ If you run into **any** issues while using this template, or have suggestions fo
 
 3. Navigate to your created website, and follow the instructions displayed on the homepage (if any) to finalize the setup.
 
+### Publication Types
+
+In a publication's front matter under `_publications/`, use the optional `pub_type` field for labels such as `Findings`, `Oral`, `Spotlight`, or `Poster`:
+
+```yaml
+pub:            "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+pub_date:       "2026"
+pub_type:       "Findings"
+```
+
+The type appears after the year on the homepage and Publications page, on both desktop and mobile. Omit `pub_type` or leave it empty when no label is needed. Keep `pub_date` as the year so publications remain grouped correctly.
+
